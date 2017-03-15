@@ -9,12 +9,10 @@
   - [Sync Roles](https://github.com/katagatame/Protomolecule/wiki/Admin-Commands#sync)
 
 - [User Commands](https://github.com/katagatame/Protomolecule/wiki/User-Commands)
+  - [List Roles](https://github.com/katagatame/Protomolecule/wiki/User-Commands#list)
   - [Get Role](https://github.com/katagatame/Protomolecule/wiki/User-Commands#get-role)
   - [Destroy Role](https://github.com/katagatame/Protomolecule/wiki/User-Commands#destroy-role)
-
-- [Shared Commands](https://github.com/katagatame/Protomolecule/wiki/Shared-Commands)
-  - [List Roles](https://github.com/katagatame/Protomolecule/wiki/Shared-Commands#list)
-  - [User Stats](https://github.com/katagatame/Protomolecule/wiki/Shared-Commands#stats)
+  - [User Stats](https://github.com/katagatame/Protomolecule/wiki/User-Commands#stats)
 
 - [Available YAMDBF Commands](https://github.com/katagatame/Protomolecule/wiki/Available-YAMDBF-Commands)
   - [Help](https://github.com/katagatame/Protomolecule/wiki/Available-YAMDBF-Commands#help)
