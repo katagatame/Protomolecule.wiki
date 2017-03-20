@@ -6,6 +6,11 @@ This command searches for information about the specified *Belta* term.
 
 _*If Protomolecule tells you to be more specific, type the term as if it were case-sensitive._
 
+### Disekowtalowda Dictionary 
+This command interacts with the Dictionary as a whole.
+
+> **Usage** `.dd <Argument>`
+
 ---
 
 # Admin Commands
