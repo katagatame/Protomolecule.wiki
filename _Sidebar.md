@@ -9,5 +9,6 @@
   - [Admin Commands](https://github.com/katagatame/Protomolecule/wiki/Disekowtalowda-Dictionary-Commands#Admin-Commands)
 
 [General Commands](https://github.com/katagatame/Protomolecule/wiki/General-Commands)
+  - [User Commands](https://github.com/katagatame/Protomolecule/wiki/General-Commands#User-Commands)
 
 [Server Owner Commands](https://github.com/katagatame/Protomolecule/wiki/Server-Owner-Commands)
