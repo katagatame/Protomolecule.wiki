@@ -11,4 +11,4 @@ General purpose bot for The Unofficial Expanse server.
 ### [General Commands](https://github.com/katagatame/Protomolecule/wiki/General-Commands)
   - [User Commands](https://github.com/katagatame/Protomolecule/wiki/General-Commands#User-Commands)
 
-### [Server Owner Commands](https://github.com/katagatame/Protomolecule/wiki/Assignment-Commands)
+### [Server Owner Commands](https://github.com/katagatame/Protomolecule/wiki/Server-Owner-Commands)
