@@ -1,4 +1,7 @@
 [Home](https://github.com/katagatame/Protomolecule/wiki)
+
+- [Disekowtalowda Dictionary Commands](https://github.com/katagatame/Protomolecule/wiki/Disekowtalowda-Dictionary-Commands)
+
 - [Server Owner Commands](https://github.com/katagatame/Protomolecule/wiki/Server-Owner-Commands)
   - [Set Admin Role (set)](https://github.com/katagatame/Protomolecule/wiki/Server-Owner-Commands#set-admin-role-set)
   - [Set Admin Role (check)](https://github.com/katagatame/Protomolecule/wiki/Server-Owner-Commands#set-admin-role-check)
