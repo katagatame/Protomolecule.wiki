@@ -1,12 +1,14 @@
 General purpose bot for The Unofficial Expanse server.
 
-### Disekowtalowda Dictionary
-- [User Commands](https://github.com/katagatame/Protomolecule/wiki/Disekowtalowda-Dictionary-Commands)
+### [Assignment Commands](https://github.com/katagatame/Protomolecule/wiki/Assignment-Commands)
+  - [User Commands](https://github.com/katagatame/Protomolecule/wiki/Assignment-Commands#User-Commands)
+  - [Admin Commands](https://github.com/katagatame/Protomolecule/wiki/Assignment-Commands#Admin-Commands)
 
-### General Commands
-- [Server Owner Commands](https://github.com/katagatame/Protomolecule/wiki/Server-Owner-Commands)
-- [Admin Commands](https://github.com/katagatame/Protomolecule/wiki/Admin-Commands)
-- [User Commands](https://github.com/katagatame/Protomolecule/wiki/User-Commands)
-- [Available YAMDBF Commands](https://github.com/katagatame/Protomolecule/wiki/Available-YAMDBF-Commands)
+### [Disekowtalowda Dictionary](https://github.com/katagatame/Protomolecule/wiki/Disekowtalowda-Dictionary-Commands)
+  - [User Commands](https://github.com/katagatame/Protomolecule/wiki/Disekowtalowda-Dictionary-Commands#User-Commands)
+  - [Admin Commands](https://github.com/katagatame/Protomolecule/wiki/Disekowtalowda-Dictionary-Commands#Admin-Commands)
 
----
+### [General Commands](https://github.com/katagatame/Protomolecule/wiki/General-Commands)
+  - [User Commands](https://github.com/katagatame/Protomolecule/wiki/General-Commands#User-Commands)
+
+### [Server Owner Commands](https://github.com/katagatame/Protomolecule/wiki/Assignment-Commands)
