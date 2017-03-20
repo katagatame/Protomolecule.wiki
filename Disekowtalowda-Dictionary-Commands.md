@@ -11,6 +11,9 @@ This command interacts with the Dictionary as a whole.
 
 > **Usage** `.dd <Argument>`
 
+Current Arguments:
+- chars
+
 ---
 
 # Admin Commands
