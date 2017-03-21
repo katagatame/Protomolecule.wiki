@@ -1,4 +1,3 @@
-# Server Owner Commands
 ### Set Prefix (set)
 This command set the bot command prefix for the server.
 
