@@ -1,44 +1,71 @@
 # User Commands
-### List Roles
+## List Roles
 This command will display all of the roles that are available to be assigned.
 
-> **Usage** `.list`
+**Usage**
+> `.l`
+>
+> `.list`
 
-### Get Role
+## Get Role
 This command will assign a specific role to yourself.
 
-> **Usage** `.gr <Role Name>`
+**Usage**
+> `.gr <Role Name>`
+>
+> `.gr <Role Name>, <Role Name>, ...`
 
 _*If Rasputin tells you to be more specific, type the role as if it were case-sensitive.  Rasputin will then find your specific role._
 
-### Destroy Role
+## Destroy Role
 This command will remove a specific role to yourself.
 
-> **Usage** `.dr <Role Name>`
+**Usage**
+> `.dr <Role Name>`
+>
+> `.dr <Role Name>, <Role Name>, ...`
 
 _*If Rasputin tells you to be more specific, type the role as if it were case-sensitive. Rasputin will then find your specific role._
 
 # Admin Commands
-### List Roles
+## List Roles
 This command will display all of the roles that are available to be for you to allow/disallow and their current status.
 
-> **Usage** `.list`
+**Usage**
+> `.l`
+>
+> `.list`
 
-### Allow Role
-This command will allow a specific role to be self-assignable, via the [Get Role]() command.
+## Allow Role
+This command will allow a specific role to be self-assignable, via the [Get Role](https://github.com/katagatame/Protomolecule/wiki/Assignment#get-role) command.
 
-> **Usage** `.allow <Role Name>`
+**Usage**
+> `.a <Role Name>`
+>
+> `.a <Role Name>, <Role Name>, ...`
+>
+> `.allow <Role Name>`
+>
+> `.allow <Role Name>, <Role Name>, ...`
 
 _*If Rasputin tells you to be more specific, type the role as if it were case-sensitive._
 
-### Disallow Role
+## Disallow Role
 This command will disallow a specific role to be self-assignable.
 
-> **Usage** `.disallow <Role Name>`
+**Usage**
+> `.d <Role Name>`
+>
+> `.d <Role Name>, <Role Name>, ...`
+>
+> `.disallow <Role Name>`
+>
+> `.disallow <Role Name>, <Role Name>, ...`
 
 _*If Rasputin tells you to be more specific, type the role as if it were case-sensitive._
 
-### Sync Roles
+## Sync Roles
 This command will remove any roles from `guild-storage` that are not current server roles.
 
-> **Usage** `.sync`
+**Usage**
+> `.sync`
