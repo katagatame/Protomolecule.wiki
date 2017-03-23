@@ -1,11 +1,14 @@
 # User Commands
-### Avasarala Quotes
+## Avasarala Quotes
 This command will return a random quote from Chrisjen Avasarala.
 
-> **Usage** `.ca`
+**Usage**
+> `.ca`
 
-### User Stats
+## User Stats
 This command will display basic discord user stats, of the user that ran the command.
 
-> **Usage** `.stats`
-
+**Usage**
+> `.s`
+>
+> `.stats`
