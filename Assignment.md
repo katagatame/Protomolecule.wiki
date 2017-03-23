@@ -37,7 +37,7 @@ This command will display all of the roles that are available to be for you to a
 > `.list`
 
 ## Allow Role
-This command will allow a specific role to be self-assignable, via the [Get Role](https://github.com/katagatame/Protomolecule/wiki/Assignment#get-role) command.
+This command will allow a specific role to be self-assignable, via the [Get Role](#get-role) command.
 
 **Usage**
 > `.a <Role Name>`
