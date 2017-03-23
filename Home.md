@@ -4,6 +4,8 @@ General purpose bot for The Unofficial Expanse server.
   - [User Commands](https://github.com/katagatame/Protomolecule/wiki/Assignment#user-commands)
   - [Admin Commands](https://github.com/katagatame/Protomolecule/wiki/Assignment#admin-commands)
 
+### [Belta Word Search](https://github.com/katagatame/Protomolecule/wiki/Belta-Word-Search)
+
 ### [Disekowtalowda Dictionary](https://github.com/katagatame/Protomolecule/wiki/Disekowtalowda-Dictionary)
 
 ### [General](https://github.com/katagatame/Protomolecule/wiki/General)
