@@ -1,4 +1,3 @@
-# Belta Word Search
 This command searches for information about the specified *Belta* term.
 
 **Usage**
