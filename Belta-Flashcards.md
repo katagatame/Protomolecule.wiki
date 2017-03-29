@@ -12,4 +12,4 @@ You will have ten seconds to respond.
 
 **Example Output**
 
-![Belta Flashcard](http://imgur.com/TcOdwxQ)
+![Belta Flashcard](http://i.imgur.com/TcOdwxQ.png)
