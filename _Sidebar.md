@@ -4,11 +4,11 @@
   - [User Commands](https://github.com/katagatame/Protomolecule/wiki/Assignment#user-commands)
   - [Admin Commands](https://github.com/katagatame/Protomolecule/wiki/Assignment#admin-commands)
 
+[Belta Flashcards](https://github.com/katagatame/Protomolecule/wiki/Belta-Flashcards)
+
 [Belta Word Search](https://github.com/katagatame/Protomolecule/wiki/Belta-Word-Search)
 
 [Disekowtalowda Dictionary](https://github.com/katagatame/Protomolecule/wiki/Disekowtalowda-Dictionary)
-
-[Belta Flashcards](https://github.com/katagatame/Protomolecule/wiki/Belta-Flashcards)
 
 [General](https://github.com/katagatame/Protomolecule/wiki/General)
   - [User Commands](https://github.com/katagatame/Protomolecule/wiki/General#user-commands)
