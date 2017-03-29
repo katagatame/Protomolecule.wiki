@@ -1,4 +1,3 @@
-# Disekowtalowda Dictionary 
 This command interacts with the Dictionary as a whole.
 
 **Usage**
